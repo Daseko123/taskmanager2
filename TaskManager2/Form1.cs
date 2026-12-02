@@ -19,11 +19,17 @@ namespace TaskManager2
         private List<TaskItem> tasks = new List<TaskItem>();
 
         // json tiedoston nimi
-        private string fileName = "tasks.json";
+        private string fileName = Path.Combine(
+    Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
+    "TaskManager2",
+    "tasks.json");
 
         public Form1()
         {
             InitializeComponent();
+
+            // luo tallennuskansion jos sitä ei vielä ole
+            Directory.CreateDirectory(Path.GetDirectoryName(fileName));
 
             // lataa tallennetut tehtävät ja päivittää listan
             LoadTasks();
@@ -101,10 +107,10 @@ namespace TaskManager2
 
                 File.WriteAllText(fileName, json);
             }
-            catch
+            catch(Exception ex)
             {
                 // näyttää virheilmoituksen jos tallennus epäonnistuu
-                MessageBox.Show("Could not save tasks.");
+                MessageBox.Show("Could not save tasks."+ex.StackTrace+ex.Message+ex.InnerException);
             }
         }
 

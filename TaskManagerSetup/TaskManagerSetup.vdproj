@@ -15,20 +15,14 @@
     {
         "Entry"
         {
-        "MsmKey" = "8:_01B04103F228465CAA45204072AEB63D"
-        "OwnerKey" = "8:_UNDEFINED"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
         "MsmKey" = "8:_06472F20AA1FB1F0B23284474B05A281"
-        "OwnerKey" = "8:_673F012115814328802C1440B11F17C2"
+        "OwnerKey" = "8:_37FDD39E40E54424B13A5BD791BF6672"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
         "MsmKey" = "8:_11EFA204C69B62F6EBA20B21A6D6B735"
-        "OwnerKey" = "8:_673F012115814328802C1440B11F17C2"
+        "OwnerKey" = "8:_37FDD39E40E54424B13A5BD791BF6672"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
@@ -46,7 +40,7 @@
         "Entry"
         {
         "MsmKey" = "8:_2037BF09D3F9DEC984B4ED2FEFB8B9C3"
-        "OwnerKey" = "8:_673F012115814328802C1440B11F17C2"
+        "OwnerKey" = "8:_37FDD39E40E54424B13A5BD791BF6672"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
@@ -70,13 +64,13 @@
         "Entry"
         {
         "MsmKey" = "8:_2107D9768B5EA5B19D69BEA88D3F710C"
-        "OwnerKey" = "8:_673F012115814328802C1440B11F17C2"
+        "OwnerKey" = "8:_37FDD39E40E54424B13A5BD791BF6672"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
         "MsmKey" = "8:_365F7BF63C4B4BFDC1B8691300837C35"
-        "OwnerKey" = "8:_673F012115814328802C1440B11F17C2"
+        "OwnerKey" = "8:_37FDD39E40E54424B13A5BD791BF6672"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
@@ -124,37 +118,37 @@
         "Entry"
         {
         "MsmKey" = "8:_37FC57D55081CF3C30949D8648A12E25"
-        "OwnerKey" = "8:_673F012115814328802C1440B11F17C2"
+        "OwnerKey" = "8:_37FDD39E40E54424B13A5BD791BF6672"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
-        "MsmKey" = "8:_3B6B2EF148964EDA7BADD65BEFFB9960"
-        "OwnerKey" = "8:_37FC57D55081CF3C30949D8648A12E25"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_3B6B2EF148964EDA7BADD65BEFFB9960"
-        "OwnerKey" = "8:_83BA1F497E7752B150874C2D8089645E"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_3B6B2EF148964EDA7BADD65BEFFB9960"
-        "OwnerKey" = "8:_673F012115814328802C1440B11F17C2"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_673F012115814328802C1440B11F17C2"
+        "MsmKey" = "8:_37FDD39E40E54424B13A5BD791BF6672"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
+        "MsmKey" = "8:_3B6B2EF148964EDA7BADD65BEFFB9960"
+        "OwnerKey" = "8:_37FC57D55081CF3C30949D8648A12E25"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_3B6B2EF148964EDA7BADD65BEFFB9960"
+        "OwnerKey" = "8:_83BA1F497E7752B150874C2D8089645E"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_3B6B2EF148964EDA7BADD65BEFFB9960"
+        "OwnerKey" = "8:_37FDD39E40E54424B13A5BD791BF6672"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
         "MsmKey" = "8:_812264D911223814AEC2C9B0405570EF"
-        "OwnerKey" = "8:_673F012115814328802C1440B11F17C2"
+        "OwnerKey" = "8:_37FDD39E40E54424B13A5BD791BF6672"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
@@ -166,13 +160,19 @@
         "Entry"
         {
         "MsmKey" = "8:_83BA1F497E7752B150874C2D8089645E"
-        "OwnerKey" = "8:_673F012115814328802C1440B11F17C2"
+        "OwnerKey" = "8:_37FDD39E40E54424B13A5BD791BF6672"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
         "MsmKey" = "8:_83BA1F497E7752B150874C2D8089645E"
-        "OwnerKey" = "8:_01B04103F228465CAA45204072AEB63D"
+        "OwnerKey" = "8:_91BF4F939C044C2B892DB310F0CDA9DF"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_91BF4F939C044C2B892DB310F0CDA9DF"
+        "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
@@ -196,7 +196,7 @@
         "Entry"
         {
         "MsmKey" = "8:_EC0BB17707492CDAE08B108043338EBE"
-        "OwnerKey" = "8:_673F012115814328802C1440B11F17C2"
+        "OwnerKey" = "8:_37FDD39E40E54424B13A5BD791BF6672"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
@@ -208,7 +208,7 @@
         "Entry"
         {
         "MsmKey" = "8:_F776E659B10B7AF5752455A524D67D63"
-        "OwnerKey" = "8:_673F012115814328802C1440B11F17C2"
+        "OwnerKey" = "8:_37FDD39E40E54424B13A5BD791BF6672"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
@@ -226,13 +226,13 @@
         "Entry"
         {
         "MsmKey" = "8:_UNDEFINED"
-        "OwnerKey" = "8:_01B04103F228465CAA45204072AEB63D"
+        "OwnerKey" = "8:_91BF4F939C044C2B892DB310F0CDA9DF"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
         "MsmKey" = "8:_UNDEFINED"
-        "OwnerKey" = "8:_673F012115814328802C1440B11F17C2"
+        "OwnerKey" = "8:_37FDD39E40E54424B13A5BD791BF6672"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
@@ -313,6 +313,22 @@
         "PrivateKeyFile" = "8:"
         "TimeStampServer" = "8:"
         "InstallerBootstrapper" = "3:2"
+            "BootstrapperCfg:{63ACBE69-63AA-4F98-B2B6-99F9E24495F2}"
+            {
+            "Enabled" = "11:TRUE"
+            "PromptEnabled" = "11:TRUE"
+            "PrerequisitesLocation" = "2:1"
+            "Url" = "8:"
+            "ComponentsUrl" = "8:"
+                "Items"
+                {
+                    "{EDC2488A-8267-493A-A98E-7D9C3B36CDF3}:.NETFramework,Version=v4.7.2"
+                    {
+                    "Name" = "8:Microsoft .NET Framework 4.7.2 (x86 and x64)"
+                    "ProductCode" = "8:.NETFramework,Version=v4.7.2"
+                    }
+                }
+            }
         }
         "Release"
         {
@@ -329,6 +345,14 @@
         "PrivateKeyFile" = "8:"
         "TimeStampServer" = "8:"
         "InstallerBootstrapper" = "3:2"
+            "BootstrapperCfg:{63ACBE69-63AA-4F98-B2B6-99F9E24495F2}"
+            {
+            "Enabled" = "11:TRUE"
+            "PromptEnabled" = "11:TRUE"
+            "PrerequisitesLocation" = "2:1"
+            "Url" = "8:"
+            "ComponentsUrl" = "8:"
+            }
         }
     }
     "Deployable"
@@ -358,37 +382,6 @@
         }
         "File"
         {
-            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_01B04103F228465CAA45204072AEB63D"
-            {
-            "AssemblyRegister" = "3:1"
-            "AssemblyIsInGAC" = "11:FALSE"
-            "AssemblyAsmDisplayName" = "8:TaskManager2, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL"
-                "ScatterAssemblies"
-                {
-                    "_01B04103F228465CAA45204072AEB63D"
-                    {
-                    "Name" = "8:TaskManager2.exe"
-                    "Attributes" = "3:512"
-                    }
-                }
-            "SourcePath" = "8:..\\..\\..\\..\\..\\Downloads\\Taskmanagerexe\\TaskManager2.exe"
-            "TargetName" = "8:"
-            "Tag" = "8:"
-            "Folder" = "8:_72CA5104A5ED420785F839078EA2B7E6"
-            "Condition" = "8:"
-            "Transitive" = "11:FALSE"
-            "Vital" = "11:TRUE"
-            "ReadOnly" = "11:FALSE"
-            "Hidden" = "11:FALSE"
-            "System" = "11:FALSE"
-            "Permanent" = "11:FALSE"
-            "SharedLegacy" = "11:FALSE"
-            "PackageAs" = "3:1"
-            "Register" = "3:1"
-            "Exclude" = "11:FALSE"
-            "IsDependency" = "11:FALSE"
-            "IsolateTo" = "8:"
-            }
             "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_06472F20AA1FB1F0B23284474B05A281"
             {
             "AssemblyRegister" = "3:1"
@@ -668,6 +661,37 @@
             "IsDependency" = "11:TRUE"
             "IsolateTo" = "8:"
             }
+            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_91BF4F939C044C2B892DB310F0CDA9DF"
+            {
+            "AssemblyRegister" = "3:1"
+            "AssemblyIsInGAC" = "11:FALSE"
+            "AssemblyAsmDisplayName" = "8:TaskManager2, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL"
+                "ScatterAssemblies"
+                {
+                    "_91BF4F939C044C2B892DB310F0CDA9DF"
+                    {
+                    "Name" = "8:TaskManager2.exe"
+                    "Attributes" = "3:512"
+                    }
+                }
+            "SourcePath" = "8:..\\..\\..\\..\\..\\Downloads\\Taskmanagerexe\\TaskManager2.exe"
+            "TargetName" = "8:"
+            "Tag" = "8:"
+            "Folder" = "8:_72CA5104A5ED420785F839078EA2B7E6"
+            "Condition" = "8:"
+            "Transitive" = "11:FALSE"
+            "Vital" = "11:TRUE"
+            "ReadOnly" = "11:FALSE"
+            "Hidden" = "11:FALSE"
+            "System" = "11:FALSE"
+            "Permanent" = "11:FALSE"
+            "SharedLegacy" = "11:FALSE"
+            "PackageAs" = "3:1"
+            "Register" = "3:1"
+            "Exclude" = "11:FALSE"
+            "IsDependency" = "11:FALSE"
+            "IsolateTo" = "8:"
+            }
             "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_EC0BB17707492CDAE08B108043338EBE"
             {
             "AssemblyRegister" = "3:1"
@@ -787,7 +811,7 @@
         "Name" = "8:Microsoft Visual Studio"
         "ProductName" = "8:TaskManagerSetup"
         "ProductCode" = "8:{4C07AA0D-B202-4371-9310-F48FC46A06CF}"
-        "PackageCode" = "8:{83CCF03F-2E1D-4FB2-B681-D0EC46ED2236}"
+        "PackageCode" = "8:{CDBC8171-27FE-4673-93A3-7B1CFF2A4E92}"
         "UpgradeCode" = "8:{B5F3F0EC-62ED-4A78-9BEA-B54545C761F8}"
         "AspNetVersion" = "8:2.0.50727.0"
         "RestartWWWService" = "11:FALSE"
@@ -907,15 +931,15 @@
         }
         "Shortcut"
         {
-            "{970C0BB2-C7D0-45D7-ABFA-7EC378858BC0}:_36B9F94F115542DFBE58E91294ABD070"
+            "{970C0BB2-C7D0-45D7-ABFA-7EC378858BC0}:_1D96D068DC06463FBB04F421DF495D1D"
             {
-            "Name" = "8:TaskManager2"
+            "Name" = "8:Task Manager 2"
             "Arguments" = "8:"
             "Description" = "8:"
             "ShowCmd" = "3:1"
             "IconIndex" = "3:0"
             "Transitive" = "11:FALSE"
-            "Target" = "8:_01B04103F228465CAA45204072AEB63D"
+            "Target" = "8:_91BF4F939C044C2B892DB310F0CDA9DF"
             "Folder" = "8:_DBDEB7BE6D8F4952B1E6502A81281556"
             "WorkingFolder" = "8:_72CA5104A5ED420785F839078EA2B7E6"
             "Icon" = "8:"
@@ -1320,7 +1344,7 @@
         }
         "ProjectOutput"
         {
-            "{5259A561-127C-4D43-A0A1-72F10C7B3BF8}:_673F012115814328802C1440B11F17C2"
+            "{5259A561-127C-4D43-A0A1-72F10C7B3BF8}:_37FDD39E40E54424B13A5BD791BF6672"
             {
             "SourcePath" = "8:..\\TaskManager2\\obj\\Debug\\TaskManager2.exe"
             "TargetName" = "8:"
